@@ -1,4 +1,7 @@
-Project Summary: Nashville Housing Data Cleaning and Transformation
+Project Summary:
+
+
+Nashville Housing Data Cleaning and Transformation
 Objective:
 The objective of this project is to clean and standardize the Nashville housing dataset. This involves converting date formats, filling in missing property addresses, breaking out combined address fields into individual columns, transforming specific field values, and removing duplicate records. The goal is to prepare the data for accurate analysis and reporting.
 
